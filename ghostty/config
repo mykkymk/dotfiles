@@ -1,0 +1,12 @@
+theme = catppuccin-mocha
+#font-family =  Meslo LGS Nerd Font Mono
+font-family =  Fira Code
+font-size = 12
+font-feature = "liga"
+font-feature = "calt"
+font-feature = "ss01"
+font-feature = "ss02"
+background-opacity = 0.95
+gtk-titlebar = false 
+
+
